@@ -86,7 +86,7 @@ args = ["-B", "/绝对路径/server.py", "--mac-ax", "--edit"]
 | 会话失效、超时、返回空白、同时有人操作 | 暂停写入，恢复连接后先回读。画布异常时不要保存或覆盖 |
 | 权限或审批拒绝、只读、锁定、签名问题 | 停止写入，先解决对应的权限或完整性问题 |
 
-在 [yingdao-mcp 的维护记录](https://github.com/Funnys233/yingdao-mcp/blob/fc6fc2945e0e8c4059f0f413b9bfcb5419004418/skills/yingdao-connector-debug/references/development-workflow.md#L117-L122) 中，有个案例只想改第 4 块的命名模板，但第 36 行的旧「获取资产」在整页解析时触发了 `visualflow_parse_21020`。另见 [排错手册](https://github.com/Funnys233/yingdao-mcp/blob/fc6fc2945e0e8c4059f0f413b9bfcb5419004418/skills/yingdao-connector-debug/references/troubleshooting-playbook.md#L82-L87) 中 `visualflow_parse_21044` 的旧指令原型问题。请以现场原始报错和实际流程为准。
+在 [排错手册中的开发工作流](../skills/yingdao-connector-debug/references/development-workflow.md#L117-L122) 中，有个案例只想改第 4 块的命名模板，但第 36 行的旧「获取资产」在整页解析时触发了 `visualflow_parse_21020`。另见 [排错手册](../skills/yingdao-connector-debug/references/troubleshooting-playbook.md#L82-L87) 中 `visualflow_parse_21044` 的旧指令原型问题。请以现场原始报错和实际流程为准。
 
 ### 原地修改一条指令
 

@@ -41,7 +41,7 @@
 ### 1. 克隆仓库并准备账号配置
 
 ```powershell
-git clone https://github.com/Funnys233/yingdao-mcp.git
+git clone https://github.com/jianbin040111-ctrl/yingdao-mcp.git
 cd yingdao-mcp
 copy yingdao-ops-mcp\.env.example yingdao-ops-mcp\.env
 ```
